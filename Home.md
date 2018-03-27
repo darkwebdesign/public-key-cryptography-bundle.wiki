@@ -1,1 +1,1 @@
-Welcome to the public-key-cryptography-bundle wiki!
+Welcome to the Public Key Cryptography Bundle wiki!
